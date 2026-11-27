@@ -1,0 +1,12 @@
+{"question": "Which larch decking boards do you have, and in what lengths?", "expected": ["1329851", "1330077", "1168590", "1173418", "1348202", "1348203"], "type": "answer"}
+{"question": "I need a thermo-ash board at least three metres long.", "expected": ["1338643", "1338645", "1338646", "1338647", "1346631", "1348695", "1348696", "1350507"], "type": "answer"}
+{"question": "Are any ipe boards on promotion?", "expected": ["1328582"], "type": "answer"}
+{"question": "Do you sell teak garden furniture?", "expected": [], "type": "no_match"}
+{"question": "What do you have for a terrace?", "expected": null, "type": "clarify"}
+{"question": "Which larch decking boards are in stock in Landquart?", "expected": ["1329851", "1330077", "1168590", "1173418"], "type": "answer"}
+{"question": "Do you have a WPC substructure?", "expected": ["1023546", "1332005", "1246633", "1332006"], "type": "answer"}
+{"question": "Habt ihr Terrassendielen aus Robinie?", "expected": ["1331989", "1331990", "1331991", "1331992"], "type": "answer"}
+{"question": "Do you have swiss stone pine decking boards?", "expected": ["1332010", "1347683"], "type": "answer"}
+{"question": "Tell me about article 1350152, is it larch?", "expected": ["1350152"], "type": "answer"}
+{"question": "I need an Accoya substructure for my deck.", "expected": ["1332002", "1332003"], "type": "answer"}
+{"question": "Qlick Light aluminium profiles for 140 mm boards", "expected": ["1331024", "1331025"], "type": "answer"}

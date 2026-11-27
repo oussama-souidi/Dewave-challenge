@@ -1,0 +1,8 @@
+.env
+.venv
+.git
+cache
+__pycache__
+data/index.npz
+*.pdf
+logs

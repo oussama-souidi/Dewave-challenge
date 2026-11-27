@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+cache/
+data/index.npz
+.claude/
+Challenge.pdf
+logs/

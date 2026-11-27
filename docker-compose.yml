@@ -1,0 +1,14 @@
+services:
+  app:
+    build: .
+    ports:
+      - "7860:7860"
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - models:/models  # embedding + whisper models, downloaded once
+      - ./logs:/app/logs  # request log + answer cache, kept on your disk across restarts
+
+volumes:
+  models:
